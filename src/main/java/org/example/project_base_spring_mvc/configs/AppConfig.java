@@ -10,7 +10,7 @@ import org.thymeleaf.spring6.view.ThymeleafViewResolver;
 
 @Configuration
 @EnableWebMvc
-@ComponentScan(basePackages = "org.example.project_base_spring_mvc")
+@ComponentScan(basePackages = "org.example")
 public class AppConfig {
 
     @Bean
